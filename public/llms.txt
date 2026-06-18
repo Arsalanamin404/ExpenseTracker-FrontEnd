@@ -1,0 +1,7 @@
+# HisabFlow
+
+> HisabFlow is a personal expense tracking app — har kharch ka hisab. Log expenses, organize them into custom categories, and review monthly trends with clear reports.
+
+## Pages
+
+- [Home](/): Landing page introducing HisabFlow and its features.
